@@ -14,107 +14,26 @@ import RestingRule from '../components/case-study/RestingRule.astro';
 <main id="main" class="relative max-w-page mx-auto px-6 md:px-20 pb-72 pt-28 md:pt-40 font-sans text-neutral-800 selection:bg-amber-500/20 selection:text-neutral-900">
 
     <!-- HERO SECTION: Luminous & Grounded Career Opening -->
-    <section id="hero" aria-labelledby="hero-title" class="relative mb-32 md:mb-48">
+    <section id="hero" aria-labelledby="hero-title" class="relative mb-20 md:mb-28">
       <!-- Monumental Career Headline -->
-      <div class="max-w-6xl mb-16 relative">
+      <div class="max-w-6xl relative">
         <h1 id="hero-title" class="font-serif text-5xl sm:text-7xl lg:text-[6.75rem] font-normal leading-[0.93] tracking-[-0.04em] text-neutral-950 mb-8 text-balance transition-all duration-700">
           Closing the distance between intent and interface.
         </h1>
 
         <!-- Intermediate Scale Bridge -->
-        <p class="text-2xl sm:text-3xl text-neutral-800 font-normal leading-snug tracking-tight mb-14 max-w-[50ch]">
-          I’m Meghan Lendhe. I’m a product designer focused on NeuroHCI and biosignal computing.
+        <p class="text-2xl sm:text-3xl text-neutral-800 font-normal leading-snug tracking-tight max-w-[50ch]">
+          I’m Meghan Lendhe. I’ve designed products across healthcare, government services, and commerce.
         </p>
-
-        <div class="grid grid-cols-1 lg:grid-cols-[1.35fr_0.65fr] gap-12 lg:gap-20 items-start">
-          <div>
-            <p class="text-lg sm:text-xl text-neutral-700 font-normal leading-[1.8] max-w-[52ch] text-pretty">
-              My background is in end-to-end product design across healthcare, government services, and commerce. Today, I focus on neural interfaces and biosignal systems: decoding intent directly from the body to eliminate friction between humans and computers.
-            </p>
-          </div>
-
-          <!-- Section Roadmap (Clear, Human, Zero Boxes) -->
-          <div class="space-y-6 lg:pt-1">
-            <div class="text-[10px] font-mono uppercase tracking-[0.28em] text-neutral-600 font-medium">EXPLORE WORK</div>
-            <nav aria-label="Page navigation" class="flex flex-col gap-3 font-mono text-xs tracking-wider">
-              <a href="#research" class="group flex items-center justify-between border-b border-neutral-200 pb-2.5 text-neutral-900 transition-luxury hover:text-amber-700 hover:border-amber-500 font-medium">
-                <span>01. NEUROHCI &amp; BIOSIGNALS</span>
-                <span class="text-neutral-500 group-hover:text-amber-700 group-hover:translate-x-1.5 transition-luxury">→</span>
-              </a>
-              <a href="#product-design" class="group flex items-center justify-between border-b border-neutral-200 pb-2.5 text-neutral-700 transition-luxury hover:text-neutral-950 hover:border-neutral-400 font-medium">
-                <span>02. PRODUCT DESIGN CASE STUDIES</span>
-                <span class="text-neutral-500 group-hover:text-neutral-950 group-hover:translate-x-1.5 transition-luxury">→</span>
-              </a>
-            </nav>
-          </div>
-        </div>
       </div>
 
     </section>
 
     <!-- Architectural Section Divider -->
-    <RestingRule class="mb-32 md:mb-40" />
+    <RestingRule class="mb-20 md:mb-28" />
 
-    <!-- SECTION 01: NEUROHCI EXPLORATION -->
-    <section id="research" aria-labelledby="monograph-title" class="mb-36 md:mb-48 scroll-mt-32">
-      
-      <!-- Broadsheet Spread: Cortical Topography Map (Left) & Distilled Monograph Narrative (Right) -->
-      <div class="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-20 items-center">
-        
-        <!-- Left: The Cortical Topography Scalp Field (Object of Intrigue) -->
-        <div class="relative flex flex-col items-center">
-          <div class="relative w-full aspect-square max-w-[420px] mx-auto cursor-crosshair">
-            <canvas id="cortical-topography" class="w-full h-full block"></canvas>
-          </div>
-        </div>
-
-        <!-- Right: Distilled Narrative & Archival Specimen Link -->
-        <div class="space-y-8 relative">
-          <div>
-            <h2 id="monograph-title" class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] font-normal text-neutral-950 leading-[1.02] tracking-[-0.035em] text-balance">
-              Zero-Calibration Neural Decoding
-            </h2>
-          </div>
-
-          <div class="space-y-5 text-neutral-800 font-normal text-base sm:text-lg leading-[1.75] max-w-[48ch]">
-            <p class="text-neutral-950 text-xl leading-relaxed">
-              Decoding three mental commands—motor imagery, mental calculation, and word association—from preprocessed EEG epochs.
-            </p>
-            <p class="text-neutral-600 text-base leading-relaxed">
-              Built for the NeurIPS 2026 EEG Foundation Challenge, focused on cross-participant and cross-session generalization without per-session calibration.
-            </p>
-            <div class="pt-2">
-              <a
-                href="https://github.com/meghan-lendhe/bci-thought-decoding"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="action-potential-link inline-flex items-center gap-1.5 text-xs font-mono text-neutral-900 hover:text-amber-800 pb-1 transition-luxury group font-medium"
-              >
-                <span>View on GitHub</span>
-                <span class="inline-block transition-transform duration-500 ease-luxury text-amber-800 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- Architectural Section Divider -->
-    <RestingRule class="mb-24 md:mb-32" />
-
-    <!-- SECTION 02: PRODUCT DESIGN & COMPLEX WORKFLOWS -->
-    <section id="product-design" aria-labelledby="product-title" class="pt-8">
-      
-      <div class="max-w-4xl mb-24">
-        <h2 id="product-title" class="font-serif text-4xl sm:text-6xl font-normal text-neutral-950 mb-6 tracking-[-0.035em]">
-          Product Design
-        </h2>
-        <p class="text-xl text-neutral-700 font-normal leading-[1.75] max-w-[52ch]">
-          I spent the past few years designing digital products across e-commerce, government services, and healthcare.
-        </p>
-      </div>
+    <!-- SECTION 01: PRODUCT DESIGN & COMPLEX WORKFLOWS -->
+    <section id="product-design" aria-label="Product Design Case Studies" class="mb-36 md:mb-48 scroll-mt-32">
 
       <!-- CASE STUDY SPREADS -->
       <div class="space-y-36 md:space-y-48">
@@ -210,6 +129,55 @@ import RestingRule from '../components/case-study/RestingRule.astro';
         </article>
 
       </div>
+    </section>
+
+    <!-- Architectural Section Divider -->
+    <RestingRule class="mb-32 md:mb-40" />
+
+    <!-- SECTION 02: NEUROHCI EXPLORATION -->
+    <section id="research" aria-labelledby="monograph-title" class="pt-8 scroll-mt-32">
+      
+      <!-- Broadsheet Spread: Cortical Topography Map (Left) & Distilled Monograph Narrative (Right) -->
+      <div class="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-20 items-center">
+        
+        <!-- Left: The Cortical Topography Scalp Field (Object of Intrigue) -->
+        <div class="relative flex flex-col items-center">
+          <div class="relative w-full aspect-square max-w-[420px] mx-auto cursor-crosshair">
+            <canvas id="cortical-topography" class="w-full h-full block"></canvas>
+          </div>
+        </div>
+
+        <!-- Right: Distilled Narrative & Archival Specimen Link -->
+        <div class="space-y-8 relative">
+          <div>
+            <h2 id="monograph-title" class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] font-normal text-neutral-950 leading-[1.02] tracking-[-0.035em] text-balance">
+              Zero-Calibration Neural Decoding
+            </h2>
+          </div>
+
+          <div class="space-y-5 text-neutral-800 font-normal text-base sm:text-lg leading-[1.75] max-w-[48ch]">
+            <p class="text-neutral-950 text-xl leading-relaxed">
+              Decoding three mental commands—motor imagery, mental calculation, and word association—from preprocessed EEG epochs.
+            </p>
+            <p class="text-neutral-600 text-base leading-relaxed">
+              Built for the NeurIPS 2026 EEG Foundation Challenge, focused on cross-participant and cross-session generalization without per-session calibration.
+            </p>
+            <div class="pt-2">
+              <a
+                href="https://github.com/meghan-lendhe/bci-thought-decoding"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="action-potential-link inline-flex items-center gap-1.5 text-xs font-mono text-neutral-900 hover:text-amber-800 pb-1 transition-luxury group font-medium"
+              >
+                <span>View on GitHub</span>
+                <span class="inline-block transition-transform duration-500 ease-luxury text-amber-800 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
     </section>
 
   </main>
